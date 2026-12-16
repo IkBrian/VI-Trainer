@@ -105,9 +105,7 @@ Switches follow you when you swap between Lucia and Jason, and vehicle switches 
 get into.
 
 > [!NOTE]
-> Some features are new and haven't been tested in the game yet: the gravity gun on people, character progress,
-> nitro and top speed. If something doesn't work, please [open an issue](https://github.com/IkBrian/VI-Trainer/issues)
-> with your log file attached (see [Troubleshooting](#troubleshooting)).
+> Some features may not work or have crash issues at the moment.
 
 ## Screenshots
 
@@ -129,7 +127,7 @@ your PC and is never sent anywhere. Attach it when you report a problem.
 
 **Saved locations** are kept in the same folder, in `locations.txt`.
 
-**The game crashed.** Please open an issue with what you were doing and your log file.
+**Something doesn't work, or the game crashed.** Please [open an issue](https://github.com/IkBrian/VI-Trainer/issues) with what you were doing and your log file.
 
 ## Build from source
 
