@@ -17,9 +17,11 @@ in a clean menu styled after the game's sunset colours.
 </div>
 
 > [!IMPORTANT]
-> VI Trainer works with **one game build only**: the Xbox Series ("Scarlett") version **1.0.2.1**, running under
-> **VODKA**. The trainer checks the build and won't hook into any other version.
-> Use it with your own copy of the game, in **story mode only**.
+> VI Trainer works with **one game build only**: the Xbox Series ("Scarlett") version **1.0.2.1**. The trainer
+> checks the build and won't hook into any other version. Use it with your own copy of the game, in **story mode only**.
+>
+> Created on **VODKA by Skuza**. Other runners haven't been tested, but should work if they run this same build and can
+> load a DLL into the game.
 
 ## Install
 
@@ -28,6 +30,8 @@ in a clean menu styled after the game's sunset colours.
 3. Start the game through VODKA as usual.
 4. Wait about 20 seconds after the game window appears. The trainer hooks in by itself.
 5. Press **Insert** to show or hide the menu.
+
+On another runner, load `VITrainer.dll` the way it loads mods or DLLs. The menu works the same.
 
 To remove it, close the game and delete `VITrainer.dll` from the `mods` folder.
 
@@ -142,7 +146,7 @@ This makes three files in `build\`:
 
 | File | What it is |
 | --- | --- |
-| `VITrainer.dll` | The trainer. Copy it to `VODKA\mods`. |
+| `VITrainer.dll` | The trainer. Copy it to `VODKA\mods` (or load it with your runner). |
 | `preview.exe` | Opens the menu on its own, without the game, so you can work on the UI. Set `VITRAINER_PAGE=0..6` to start on a page, `VITRAINER_SCROLL=<px>` (0 = bottom) to start scrolled. |
 | `selftest.exe` | Checks the trainer against your game files without running the game: `build\selftest.exe "path\to\game_scarlett_master.exe"` |
 
@@ -163,6 +167,7 @@ for those on this build.
 ## Credits
 
 - **[IkBrian](https://github.com/IkBrian)**: made the trainer.
+- **Skuza**: VODKA, the runner the trainer was created and tested on.
 - **[oakboat/gta6master](https://github.com/oakboat/gta6master)**: the native and memory research for this game
   build that made the trainer possible. Their findings are used, not their code.
 - [Dear ImGui](https://github.com/ocornut/imgui) (MIT) and [Lucide](https://lucide.dev) icons (ISC). See
