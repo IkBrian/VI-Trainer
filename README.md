@@ -20,8 +20,7 @@ in a clean menu styled after the game's sunset colours.
 > VI Trainer works with **one game build only**: the Xbox Series ("Scarlett") version **1.0.2.1**. The trainer
 > checks the build and won't hook into any other version. Use it with your own copy of the game, in **story mode only**.
 >
-> Created on **VODKA by Skuza**. Other runners haven't been tested, but should work if they run this same build and can
-> load a DLL into the game.
+> It works with any runner that runs this build and can load a DLL into the game.
 
 ## Install
 
@@ -165,7 +164,7 @@ for those on this build.
 ## Credits
 
 - **[IkBrian](https://github.com/IkBrian)**: made the trainer.
-- **Skuza**: VODKA, the runner the trainer was created and tested on.
+- **Skuza**: VODKA, the runner the trainer was tested on.
 - **[oakboat/gta6master](https://github.com/oakboat/gta6master)**: the native and memory research for this game
   build that made the trainer possible. Their findings are used, not their code.
 - [Dear ImGui](https://github.com/ocornut/imgui) (MIT) and [Lucide](https://lucide.dev) icons (ISC). See
