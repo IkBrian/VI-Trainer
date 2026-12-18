@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/store/icon.png" width="96" alt="VI Trainer icon">
+
 # VI Trainer
 
 **A free, open-source single-player trainer for GTA VI.**
@@ -10,9 +12,16 @@ in a clean menu styled after the game's sunset colours.
 [**Download**](https://github.com/IkBrian/VI-Trainer/releases/latest) ·
 [Install](#install) ·
 [Features](#features) ·
-[Build from source](#build-from-source)
+[Screenshots](#screenshots) ·
+[More mods](#more-gta-vi-mods)
 
-![The Player page](docs/screenshots/player.png)
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c)](https://github.com/IkBrian/VI-Trainer/releases)
+[![License](https://img.shields.io/github/license/IkBrian/VI-Trainer?style=flat-square&color=ff9b55)](LICENSE)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-1f1f2e?style=flat-square)
+
+<img src="docs/store/banner.png" width="720" alt="VI Trainer: single-player trainer for GTA VI">
 
 </div>
 
@@ -110,10 +119,11 @@ get into.
 
 | | |
 | --- | --- |
-| ![Player: progress](docs/screenshots/player-progress.png) | ![Weapons](docs/screenshots/weapons.png) |
-| ![Vehicles](docs/screenshots/vehicles.png) | ![Vehicle controls](docs/screenshots/vehicles-controls.png) |
-| ![Spawner](docs/screenshots/spawner.png) | ![World](docs/screenshots/world.png) |
-| ![Teleport](docs/screenshots/teleport.png) | ![Settings and credits](docs/screenshots/settings.png) |
+| ![Player](docs/screenshots/player.png) | ![Player: progress](docs/screenshots/player-progress.png) |
+| ![Weapons](docs/screenshots/weapons.png) | ![Vehicles](docs/screenshots/vehicles.png) |
+| ![Vehicle controls](docs/screenshots/vehicles-controls.png) | ![Spawner](docs/screenshots/spawner.png) |
+| ![World](docs/screenshots/world.png) | ![Teleport](docs/screenshots/teleport.png) |
+| ![Settings and credits](docs/screenshots/settings.png) | |
 
 ## Troubleshooting
 
@@ -160,6 +170,27 @@ This makes three files in `build\`:
 
 Not possible yet: freecam, outfits, and vehicle colours, upgrades and plates. Nobody has mapped the game functions
 for those on this build.
+
+## More GTA VI mods
+
+All free, open source and made to work together on game build 1.0.2.1.
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-Trainer"><img src="docs/store/icon.png" width="80" alt="VI Trainer icon"><br><b>VI Trainer</b></a><br>
+<sub>God mode, noclip, 329 vehicles, 106 weapons, a gravity gun and teleports</sub><br><sub><i>you're here</i></sub>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/icon.png" width="80" alt="VI-Presence icon"><br><b>VI-Presence</b></a><br>
+<sub>Discord Rich Presence: your mission, vehicle, wanted stars and character</sub><br><sub><a href="https://github.com/IkBrian/VI-Presence/releases/latest">Download</a></sub>
+</td>
+<td align="center" width="33%" valign="top">
+<a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/icon.png" width="80" alt="VI-CopBlips icon"><br><b>VI-CopBlips</b></a><br>
+<sub>Red and blue flashing cop dots back on the minimap</sub><br><sub><a href="https://github.com/IkBrian/VI-CopBlips/releases/latest">Download</a></sub>
+</td>
+</tr>
+</table>
 
 ## Credits
 
