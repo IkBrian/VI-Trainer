@@ -1,19 +1,13 @@
 <div align="center">
 
-<img src="docs/store/icon.png" width="96" alt="VI Trainer icon">
+<img src="docs/store/banner.png" width="100%" alt="VI Trainer: single-player trainer for GTA VI">
 
-# VI Trainer
-
-**A free, open-source single-player trainer for GTA VI.**
+### A free, open-source single-player trainer for GTA VI
 
 God mode, noclip, a vehicle spawner, a gravity gun, weapons, money, teleports, weather and much more,
 in a clean menu styled after the game's sunset colours.
 
-[**Download**](https://github.com/IkBrian/VI-Trainer/releases/latest) ·
-[Install](#install) ·
-[Features](#features) ·
-[Screenshots](#screenshots) ·
-[More mods](#more-gta-vi-mods)
+<a href="https://github.com/IkBrian/VI-Trainer/releases/latest"><img src="https://img.shields.io/badge/Download-VITrainer.dll-c9349b?style=for-the-badge&logo=github&logoColor=white" alt="Download VITrainer.dll"></a>
 
 [![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c)](https://github.com/IkBrian/VI-Trainer/releases)
@@ -21,7 +15,17 @@ in a clean menu styled after the game's sunset colours.
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-1f1f2e?style=flat-square)
 
-<img src="docs/store/banner.png" width="720" alt="VI Trainer: single-player trainer for GTA VI">
+**[Install](#install)** · **[Keys](#keys)** · **[Features](#features)** · **[Screenshots](#screenshots)** ·
+**[Troubleshooting](#troubleshooting)** · **[More mods](#more-gta-vi-mods)**
+
+<table>
+<tr>
+<td align="center" width="25%">🚗<br><b>329 vehicles</b><br><sub>Spawned straight into the driver's seat</sub></td>
+<td align="center" width="25%">🔫<br><b>106 weapons</b><br><sub>Plus a teleport gun and a gravity gun</sub></td>
+<td align="center" width="25%">🛡️<br><b>Guarded calls</b><br><sub>A bad call fails, the game keeps going</sub></td>
+<td align="center" width="25%">💜<br><b>Free</b><br><sub>Open source under MIT</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -33,10 +37,10 @@ in a clean menu styled after the game's sunset colours.
 
 ## Install
 
-1. Download `VITrainer.dll` from the [latest release](https://github.com/IkBrian/VI-Trainer/releases/latest).
-2. Put it in the `mods` folder next to VODKA: `VODKA\mods\VITrainer.dll`.
-3. Start the game through VODKA as usual.
-4. Wait about 20 seconds after the game window appears. The trainer hooks in by itself.
+1. **Download** `VITrainer.dll` from the [latest release](https://github.com/IkBrian/VI-Trainer/releases/latest).
+2. **Drop it** in the `mods` folder next to VODKA: `VODKA\mods\VITrainer.dll`.
+3. **Start the game** through VODKA as usual.
+4. **Wait** about 20 seconds after the game window appears. The trainer hooks in by itself.
 5. Press **Insert** to show or hide the menu.
 
 On another runner, load `VITrainer.dll` the way it loads mods or DLLs. The menu works the same.
@@ -47,12 +51,12 @@ To remove it, close the game and delete `VITrainer.dll` from the `mods` folder.
 
 | Key | What it does |
 | --- | --- |
-| **Insert** | Show or hide the menu |
-| **W A S D** | Noclip: move (with the menu hidden) |
-| **Space / Ctrl** | Noclip: up / down |
-| **Shift** | Noclip: 3× speed |
-| **Space** | Super jump (on foot, when switched on) |
-| **Right mouse / left click** | Gravity gun: grab / throw (when switched on) |
+| <kbd>Insert</kbd> | Show or hide the menu |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Noclip: move (with the menu hidden) |
+| <kbd>Space</kbd> / <kbd>Ctrl</kbd> | Noclip: up / down |
+| <kbd>Shift</kbd> | Noclip: 3× speed |
+| <kbd>Space</kbd> | Super jump (on foot, when switched on) |
+| <kbd>Right mouse</kbd> / <kbd>Left click</kbd> | Gravity gun: grab / throw (when switched on) |
 
 The **×** button only hides the menu. **Settings → Unload trainer** switches everything off and unhooks it until the
 next start.
@@ -62,7 +66,7 @@ next start.
 <table>
 <tr><td width="50%" valign="top">
 
-**Player**
+### 🧍 Player
 - God mode, never wanted, infinite stamina, invisible
 - Noclip with adjustable speed
 - Super jump, no gravity, no ragdoll, faster running and swimming
@@ -75,13 +79,13 @@ next start.
 
 </td><td valign="top">
 
-**Weapons**
+### 🔫 Weapons
 - Give any of 106 weapons and equipment, or all of them at once
 - Infinite ammo, no reload, refill ammo
 - **Teleport gun**: shoot to land where the bullet hits
 - **Gravity gun**: grab people and vehicles, carry them, throw them
 
-**Teleport**
+### 📍 Teleport
 - To your map waypoint (waits for the area to load)
 - To the other character, 50 m forward, skydive from +500 m
 - Save your own spots and come back to them any time
@@ -89,7 +93,7 @@ next start.
 </td></tr>
 <tr><td valign="top">
 
-**Vehicles**
+### 🚗 Vehicles
 - Spawn any of 329 vehicles, and get put straight into the driver's seat
 - Vehicle god mode, repair, flip upright, boost
 - Nitro, bulletproof tyres, infinite fuel, auto-repair, auto-flip
@@ -99,7 +103,7 @@ next start.
 
 </td><td valign="top">
 
-**World**
+### 🌤️ World
 - Set the time or freeze the clock
 - Change the weather
 - Game speed (slow motion)
@@ -117,28 +121,65 @@ get into.
 
 ## Screenshots
 
-| | |
-| --- | --- |
-| ![Player](docs/screenshots/player.png) | ![Player: progress](docs/screenshots/player-progress.png) |
-| ![Weapons](docs/screenshots/weapons.png) | ![Vehicles](docs/screenshots/vehicles.png) |
-| ![Vehicle controls](docs/screenshots/vehicles-controls.png) | ![Spawner](docs/screenshots/spawner.png) |
-| ![World](docs/screenshots/world.png) | ![Teleport](docs/screenshots/teleport.png) |
-| ![Settings and credits](docs/screenshots/settings.png) | |
+<table>
+<tr>
+<td width="50%"><img src="docs/store/gallery-1-player.png" alt="Player page"><p align="center"><sub><b>Player</b></sub></p></td>
+<td width="50%"><img src="docs/store/gallery-2-player-progress.png" alt="Character progress"><p align="center"><sub><b>Character progress</b></sub></p></td>
+</tr>
+<tr>
+<td><img src="docs/store/gallery-3-weapons.png" alt="Weapons page"><p align="center"><sub><b>Weapons</b></sub></p></td>
+<td><img src="docs/store/gallery-4-vehicles.png" alt="Vehicles page"><p align="center"><sub><b>Vehicles</b></sub></p></td>
+</tr>
+<tr>
+<td><img src="docs/store/gallery-5-vehicles-controls.png" alt="Vehicle controls"><p align="center"><sub><b>Vehicle controls</b></sub></p></td>
+<td><img src="docs/store/gallery-6-spawner.png" alt="Vehicle spawner"><p align="center"><sub><b>Spawner</b></sub></p></td>
+</tr>
+<tr>
+<td><img src="docs/store/gallery-7-world.png" alt="World page"><p align="center"><sub><b>World</b></sub></p></td>
+<td><img src="docs/store/gallery-8-teleport.png" alt="Teleport page"><p align="center"><sub><b>Teleport</b></sub></p></td>
+</tr>
+</table>
 
 ## Troubleshooting
 
-**The menu says "Waiting for the game" for a long time.** The trainer hooks in about 20 seconds after the game
-starts. If it never connects, you're probably on a different game version.
+<details>
+<summary><b>The menu says "Waiting for the game" for a long time</b></summary>
 
-**The log.** The trainer writes what it does to `%LOCALAPPDATA%\VITrainer\trainer.log`. Paste that path into the
-Windows address bar, or use **Settings → Open folder**. The log starts fresh every time the game starts, stays on
-your PC and is never sent anywhere. Attach it when you report a problem.
+<br>
+
+The trainer hooks in about 20 seconds after the game starts. If it never connects, you're probably on a different
+game version.
+
+</details>
+
+<details>
+<summary><b>Where is the log?</b></summary>
+
+<br>
+
+The trainer writes what it does to `%LOCALAPPDATA%\VITrainer\trainer.log`. Paste that path into the Windows address
+bar, or use **Settings → Open folder**. The log starts fresh every time the game starts, stays on your PC and is never
+sent anywhere. Attach it when you report a problem.
 
 **Saved locations** are kept in the same folder, in `locations.txt`.
 
-**Something doesn't work, or the game crashed.** Please [open an issue](https://github.com/IkBrian/VI-Trainer/issues) with what you were doing and your log file.
+</details>
 
-## Build from source
+<details>
+<summary><b>Something doesn't work, or the game crashed</b></summary>
+
+<br>
+
+Please [open an issue](https://github.com/IkBrian/VI-Trainer/issues) with what you were doing and your log file.
+
+</details>
+
+## For developers
+
+<details>
+<summary><b>Build from source</b></summary>
+
+<br>
 
 You need Windows and [Visual Studio](https://visualstudio.microsoft.com/) or the Build Tools, with the
 **Desktop development with C++** workload.
@@ -171,26 +212,38 @@ This makes three files in `build\`:
 Not possible yet: freecam, outfits, and vehicle colours, upgrades and plates. Nobody has mapped the game functions
 for those on this build.
 
+</details>
+
+<div align="center">
+
 ## More GTA VI mods
 
-All free, open source and made to work together on game build 1.0.2.1.
+<sub>All free and open source, and they work together on game build 1.0.2.1.</sub>
 
 <table>
 <tr>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/IkBrian/VI-Trainer"><img src="docs/store/icon.png" width="80" alt="VI Trainer icon"><br><b>VI Trainer</b></a><br>
-<sub>God mode, noclip, 329 vehicles, 106 weapons, a gravity gun and teleports</sub><br><sub><i>you're here</i></sub>
+<a href="https://github.com/IkBrian/VI-Trainer"><img src="docs/store/banner.png" alt="VI Trainer"></a><br>
+<b>VI Trainer</b><br>
+<sub>God mode, noclip, 329 vehicles, 106 weapons, a gravity gun and teleports</sub><br><br>
+<img src="https://img.shields.io/badge/you're_here-555?style=flat-square" alt="You're here">
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/icon.png" width="80" alt="VI-Presence icon"><br><b>VI-Presence</b></a><br>
-<sub>Discord Rich Presence: your mission, vehicle, wanted stars and character</sub><br><sub><a href="https://github.com/IkBrian/VI-Presence/releases/latest">Download</a></sub>
+<a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a><br>
+<b><a href="https://github.com/IkBrian/VI-Presence">VI-Presence</a></b><br>
+<sub>Discord Rich Presence: your mission, vehicle, wanted stars and character</sub><br><br>
+<a href="https://github.com/IkBrian/VI-Presence/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-Presence"></a>
 </td>
 <td align="center" width="33%" valign="top">
-<a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/icon.png" width="80" alt="VI-CopBlips icon"><br><b>VI-CopBlips</b></a><br>
-<sub>Red and blue flashing cop dots back on the minimap</sub><br><sub><a href="https://github.com/IkBrian/VI-CopBlips/releases/latest">Download</a></sub>
+<a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a><br>
+<b><a href="https://github.com/IkBrian/VI-CopBlips">VI-CopBlips</a></b><br>
+<sub>Red and blue flashing cop dots back on the minimap</sub><br><br>
+<a href="https://github.com/IkBrian/VI-CopBlips/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-CopBlips"></a>
 </td>
 </tr>
 </table>
+
+</div>
 
 ## Credits
 
@@ -207,6 +260,12 @@ VI Trainer is a fan project. It is not affiliated with, endorsed by or connected
 Interactive. Grand Theft Auto and GTA are their trademarks. No game files are included. It is meant for single-player
 only. Use it at your own risk, and back up your save first: character progress changes are saved to your game.
 
-Released under the [MIT licence](LICENSE).
+---
+
+<div align="center">
+
+<sub>Released under the <a href="LICENSE">MIT licence</a>.</sub>
 
 <sub>portwatch-verify-m6642jpaqcep</sub>
+
+</div>
