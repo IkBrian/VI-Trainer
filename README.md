@@ -2,66 +2,80 @@
 
 <img src="docs/store/banner.png" width="100%" alt="VI Trainer: single-player trainer for GTA VI">
 
-### A free, open-source single-player trainer for GTA VI
+# VI Trainer
 
-God mode, noclip, a vehicle spawner, a gravity gun, weapons, money, teleports, weather and much more,
-in a clean menu styled after the game's sunset colours.
+**A free, open-source single-player trainer for *Grand Theft Auto VI* on PC (game build `1.0.2.1`)**<br>
+*God mode, noclip, a vehicle spawner, a gravity gun, weapons, money, teleports and weather, in a menu styled after the game's sunset colours.*
 
 <a href="https://github.com/IkBrian/VI-Trainer/releases/latest"><img src="https://img.shields.io/badge/Download-VITrainer.dll-c9349b?style=for-the-badge&logo=github&logoColor=white" alt="Download VITrainer.dll"></a>
 
-[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release)](https://github.com/IkBrian/VI-Trainer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c)](https://github.com/IkBrian/VI-Trainer/releases)
-[![License](https://img.shields.io/github/license/IkBrian/VI-Trainer?style=flat-square&color=ff9b55)](LICENSE)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Dear ImGui](https://img.shields.io/badge/Dear_ImGui-1f1f2e?style=flat-square)
+[![Release](https://img.shields.io/github/v/release/IkBrian/VI-Trainer?style=flat-square&color=c9349b&label=release&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/IkBrian/VI-Trainer/total?style=flat-square&color=8e2a8c&labelColor=1d0a33)](https://github.com/IkBrian/VI-Trainer/releases)
+![Single-player](https://img.shields.io/badge/mode-single--player-4fe0a6?style=flat-square&labelColor=1d0a33)
+![One DLL](https://img.shields.io/badge/install-one_DLL-ff9b55?style=flat-square&labelColor=1d0a33)
+![Runner compatible](https://img.shields.io/badge/runner-compatible-b56bff?style=flat-square&labelColor=1d0a33)
+[![License](https://img.shields.io/github/license/IkBrian/VI-Trainer?style=flat-square&color=f36a78&labelColor=1d0a33)](LICENSE)
 
-**[Install](#install)** · **[Keys](#keys)** · **[Features](#features)** · **[Screenshots](#screenshots)** ·
+**[Preview](#preview)** · **[Features](#features)** · **[Install](#install)** · **[Keys](#keys)** · **[Update](#update)** ·
 **[Troubleshooting](#troubleshooting)** · **[More mods](#more-gta-vi-mods)**
-
-<table>
-<tr>
-<td align="center" width="25%">🚗<br><b>329 vehicles</b><br><sub>Spawned straight into the driver's seat</sub></td>
-<td align="center" width="25%">🔫<br><b>106 weapons</b><br><sub>Plus a teleport gun and a gravity gun</sub></td>
-<td align="center" width="25%">🛡️<br><b>Guarded calls</b><br><sub>A bad call fails, the game keeps going</sub></td>
-<td align="center" width="25%">💜<br><b>Free</b><br><sub>Open source under MIT</sub></td>
-</tr>
-</table>
 
 </div>
 
-> [!IMPORTANT]
-> VI Trainer works with **one game build only**: the Xbox Series ("Scarlett") version **1.0.2.1**. The trainer
-> checks the build and won't hook into any other version. Use it with your own copy of the game, in **story mode only**.
->
-> It works with any runner that runs this build and can load a DLL into the game.
+---
 
-## Install
+## Preview
 
-1. **Download** `VITrainer.dll` from the [latest release](https://github.com/IkBrian/VI-Trainer/releases/latest).
-2. **Drop it** in the `mods` folder next to VODKA: `VODKA\mods\VITrainer.dll`.
-3. **Start the game** through VODKA as usual.
-4. **Wait** about 20 seconds after the game window appears. The trainer hooks in by itself.
-5. Press **Insert** to show or hide the menu.
+<div align="center">
 
-On another runner, load `VITrainer.dll` the way it loads mods or DLLs. The menu works the same.
+<table>
+<tr>
+<td width="50%"><img src="docs/store/gallery-1-player.png" alt="Player page"><p align="center"><sub><b>Player</b></sub></p></td>
+<td width="50%"><img src="docs/store/gallery-2-player-progress.png" alt="Character progress"><p align="center"><sub><b>Character progress</b></sub></p></td>
+</tr>
+<tr>
+<td><img src="docs/store/gallery-3-weapons.png" alt="Weapons page"><p align="center"><sub><b>Weapons</b></sub></p></td>
+<td><img src="docs/store/gallery-4-vehicles.png" alt="Vehicles page"><p align="center"><sub><b>Vehicles</b></sub></p></td>
+</tr>
+</table>
 
-To remove it, close the game and delete `VITrainer.dll` from the `mods` folder.
+<details>
+<summary><b>More screenshots</b></summary>
 
-### Keys
+<br>
 
-| Key | What it does |
-| --- | --- |
-| <kbd>Insert</kbd> | Show or hide the menu |
-| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Noclip: move (with the menu hidden) |
-| <kbd>Space</kbd> / <kbd>Ctrl</kbd> | Noclip: up / down |
-| <kbd>Shift</kbd> | Noclip: 3× speed |
-| <kbd>Space</kbd> | Super jump (on foot, when switched on) |
-| <kbd>Right mouse</kbd> / <kbd>Left click</kbd> | Gravity gun: grab / throw (when switched on) |
+<table>
+<tr>
+<td width="50%"><img src="docs/store/gallery-5-vehicles-controls.png" alt="Vehicle controls"><p align="center"><sub><b>Vehicle controls</b></sub></p></td>
+<td width="50%"><img src="docs/store/gallery-6-spawner.png" alt="Vehicle spawner"><p align="center"><sub><b>Spawner</b></sub></p></td>
+</tr>
+<tr>
+<td><img src="docs/store/gallery-7-world.png" alt="World page"><p align="center"><sub><b>World</b></sub></p></td>
+<td><img src="docs/store/gallery-8-teleport.png" alt="Teleport page"><p align="center"><sub><b>Teleport</b></sub></p></td>
+</tr>
+</table>
 
-The **×** button only hides the menu. **Settings → Unload trainer** switches everything off and unhooks it until the
-next start.
+</details>
+
+</div>
+
+---
 
 ## Features
+
+- **329 vehicles:** spawn any of them and get put straight into the driver's seat.
+- **106 weapons:** give any weapon or all of them, with infinite ammo, plus a **teleport gun** and a **gravity gun**.
+- **God mode and noclip:** never wanted, infinite stamina, invisible, super jump, no ragdoll and more.
+- **Teleports:** to your waypoint, to the other character, or to your own saved spots.
+- **World:** set the time or freeze it, change the weather, slow motion, traffic and blackout.
+- **Character progress:** Lucia's and Jason's stat ranks, criminal record and their relationship.
+- **Follows you:** switches stay on when you swap between Lucia and Jason, and vehicle switches follow you into every
+  vehicle.
+- **Guarded calls:** every call into the game is guarded, so a bad call fails instead of crashing the game.
+
+<details>
+<summary><b>Everything in the menu</b></summary>
+
+<br>
 
 <table>
 <tr><td width="50%" valign="top">
@@ -113,66 +127,77 @@ next start.
 </td></tr>
 </table>
 
-Switches follow you when you swap between Lucia and Jason, and vehicle switches follow you into every vehicle you
-get into.
+</details>
 
 > [!NOTE]
 > Some features may not work or have crash issues at the moment.
 
-## Screenshots
+---
 
-<table>
-<tr>
-<td width="50%"><img src="docs/store/gallery-1-player.png" alt="Player page"><p align="center"><sub><b>Player</b></sub></p></td>
-<td width="50%"><img src="docs/store/gallery-2-player-progress.png" alt="Character progress"><p align="center"><sub><b>Character progress</b></sub></p></td>
-</tr>
-<tr>
-<td><img src="docs/store/gallery-3-weapons.png" alt="Weapons page"><p align="center"><sub><b>Weapons</b></sub></p></td>
-<td><img src="docs/store/gallery-4-vehicles.png" alt="Vehicles page"><p align="center"><sub><b>Vehicles</b></sub></p></td>
-</tr>
-<tr>
-<td><img src="docs/store/gallery-5-vehicles-controls.png" alt="Vehicle controls"><p align="center"><sub><b>Vehicle controls</b></sub></p></td>
-<td><img src="docs/store/gallery-6-spawner.png" alt="Vehicle spawner"><p align="center"><sub><b>Spawner</b></sub></p></td>
-</tr>
-<tr>
-<td><img src="docs/store/gallery-7-world.png" alt="World page"><p align="center"><sub><b>World</b></sub></p></td>
-<td><img src="docs/store/gallery-8-teleport.png" alt="Teleport page"><p align="center"><sub><b>Teleport</b></sub></p></td>
-</tr>
-</table>
+## Compatibility
+
+| | |
+| :--- | :--- |
+| **Game** | GTA VI PC, build **1.0.2.1** only (the trainer checks the build and won't hook into any other version) |
+| **Mode** | Story mode, with your own copy of the game |
+| **Runner** | Any runner that runs this build and can load a DLL into the game |
+| **System** | Windows 10 or 11 |
+
+---
+
+## Install
+
+> [!TIP]
+> Three steps, about a minute.
+
+1. **Download** `VITrainer.dll` from the [latest release](https://github.com/IkBrian/VI-Trainer/releases/latest).
+2. **Drop it** in your runner's `mods` folder (or load it the way your runner loads DLLs).
+3. **Play.** Start the game as usual. About 20 seconds after the game window appears, the trainer hooks in by itself.
+   Press **Insert** to show or hide the menu.
+
+To remove it, close the game and delete `VITrainer.dll` from the `mods` folder.
+
+### Keys
+
+| Key | What it does |
+| --- | --- |
+| <kbd>Insert</kbd> | Show or hide the menu |
+| <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> | Noclip: move (with the menu hidden) |
+| <kbd>Space</kbd> / <kbd>Ctrl</kbd> | Noclip: up / down |
+| <kbd>Shift</kbd> | Noclip: 3× speed |
+| <kbd>Space</kbd> | Super jump (on foot, when switched on) |
+| <kbd>Right mouse</kbd> / <kbd>Left click</kbd> | Gravity gun: grab / throw (when switched on) |
+
+The **×** button only hides the menu. **Settings → Unload trainer** switches everything off and unhooks it until the
+next start.
+
+## Update
+
+1. Close the game.
+2. Replace `VITrainer.dll` in your `mods` folder with the new one.
+
+Your saved teleport spots stay, in `%LOCALAPPDATA%\VITrainer\locations.txt`.
+
+---
 
 ## Troubleshooting
 
 <details>
-<summary><b>The menu says "Waiting for the game" for a long time</b></summary>
+<summary><b>Common problems</b></summary>
 
 <br>
 
-The trainer hooks in about 20 seconds after the game starts. If it never connects, you're probably on a different
-game version.
+- **The menu says "Waiting for the game" for a long time:** the trainer hooks in about 20 seconds after the game
+  starts. If it never connects, you're probably on a different game version.
+- **Where is the log?** `%LOCALAPPDATA%\VITrainer\trainer.log`. Paste that path into the Windows address bar, or use
+  **Settings → Open folder**. The log starts fresh every time the game starts, stays on your PC and is never sent
+  anywhere.
+- **Something doesn't work, or the game crashed:** [open an issue](https://github.com/IkBrian/VI-Trainer/issues) with
+  what you were doing and your log file.
 
 </details>
 
-<details>
-<summary><b>Where is the log?</b></summary>
-
-<br>
-
-The trainer writes what it does to `%LOCALAPPDATA%\VITrainer\trainer.log`. Paste that path into the Windows address
-bar, or use **Settings → Open folder**. The log starts fresh every time the game starts, stays on your PC and is never
-sent anywhere. Attach it when you report a problem.
-
-**Saved locations** are kept in the same folder, in `locations.txt`.
-
-</details>
-
-<details>
-<summary><b>Something doesn't work, or the game crashed</b></summary>
-
-<br>
-
-Please [open an issue](https://github.com/IkBrian/VI-Trainer/issues) with what you were doing and your log file.
-
-</details>
+---
 
 ## For developers
 
@@ -194,11 +219,16 @@ This makes three files in `build\`:
 
 | File | What it is |
 | --- | --- |
-| `VITrainer.dll` | The trainer. Copy it to `VODKA\mods` (or load it with your runner). |
+| `VITrainer.dll` | The trainer. Copy it to your runner's `mods` folder (or load it with your runner). |
 | `preview.exe` | Opens the menu on its own, without the game, so you can work on the UI. Set `VITRAINER_PAGE=0..6` to start on a page, `VITRAINER_SCROLL=<px>` (0 = bottom) to start scrolled. |
 | `selftest.exe` | Checks the trainer against your game files without running the game: `build\selftest.exe "path\to\game_scarlett_master.exe"` |
 
-### How it works
+</details>
+
+<details>
+<summary><b>How it works</b></summary>
+
+<br>
 
 - **`src/runtime.cpp`** finds the game in memory, reads every native function's hash from its stub, hooks the
   script-update function and runs the trainer's work on the game's script thread. Every call into the game is
@@ -231,7 +261,7 @@ for those on this build.
 <td align="center" width="33%" valign="top">
 <a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a><br>
 <b><a href="https://github.com/IkBrian/VI-Presence">VI-Presence</a></b><br>
-<sub>Discord Rich Presence: your mission, vehicle, wanted stars and character</sub><br><br>
+<sub>Discord Rich Presence: where you are, your mission, vehicle, weather and character</sub><br><br>
 <a href="https://github.com/IkBrian/VI-Presence/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-Presence"></a>
 </td>
 <td align="center" width="33%" valign="top">
