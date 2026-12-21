@@ -252,23 +252,31 @@ for those on this build.
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top">
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-Trainer"><img src="docs/store/banner.png" alt="VI Trainer"></a><br>
 <b>VI Trainer</b><br>
 <sub>God mode, noclip, 329 vehicles, 106 weapons, a gravity gun and teleports</sub><br><br>
 <img src="https://img.shields.io/badge/you're_here-555?style=flat-square" alt="You're here">
 </td>
-<td align="center" width="33%" valign="top">
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-Presence"><img src="https://raw.githubusercontent.com/IkBrian/VI-Presence/main/docs/modpage/banner.png" alt="VI-Presence"></a><br>
 <b><a href="https://github.com/IkBrian/VI-Presence">VI-Presence</a></b><br>
 <sub>Discord Rich Presence: where you are, your mission, vehicle, weather and character</sub><br><br>
 <a href="https://github.com/IkBrian/VI-Presence/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-Presence"></a>
 </td>
-<td align="center" width="33%" valign="top">
+</tr>
+<tr>
+<td align="center" width="50%" valign="top">
 <a href="https://github.com/IkBrian/VI-CopBlips"><img src="https://raw.githubusercontent.com/IkBrian/VI-CopBlips/main/docs/modpage/banner.png" alt="VI-CopBlips"></a><br>
 <b><a href="https://github.com/IkBrian/VI-CopBlips">VI-CopBlips</a></b><br>
 <sub>Red and blue flashing cop dots back on the minimap</sub><br><br>
 <a href="https://github.com/IkBrian/VI-CopBlips/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-CopBlips"></a>
+</td>
+<td align="center" width="50%" valign="top">
+<a href="https://github.com/IkBrian/VI-SeaLevel"><img src="https://raw.githubusercontent.com/IkBrian/VI-SeaLevel/main/docs/banner.png" alt="VI-SeaLevel"></a><br>
+<b><a href="https://github.com/IkBrian/VI-SeaLevel">VI-SeaLevel</a></b><br>
+<sub>Flood the streets, or drain the sea to walk the seabed</sub><br><br>
+<a href="https://github.com/IkBrian/VI-SeaLevel/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-SeaLevel"></a>
 </td>
 </tr>
 </table>
