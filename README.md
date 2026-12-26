@@ -279,6 +279,14 @@ for those on this build.
 <a href="https://github.com/IkBrian/VI-SeaLevel/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-SeaLevel"></a>
 </td>
 </tr>
+<tr>
+<td align="center" colspan="2" valign="top">
+<a href="https://github.com/IkBrian/VI-Snow"><img src="https://raw.githubusercontent.com/IkBrian/VI-Snow/main/docs/banner.png" width="50%" alt="VI-Snow"></a><br>
+<b><a href="https://github.com/IkBrian/VI-Snow">VI-Snow</a></b><br>
+<sub>Let it snow in Leonida: snow on the ground and falling snow, on and off with F11</sub><br><br>
+<a href="https://github.com/IkBrian/VI-Snow/releases/latest"><img src="https://img.shields.io/badge/Download-c9349b?style=flat-square" alt="Download VI-Snow"></a>
+</td>
+</tr>
 </table>
 
 </div>
